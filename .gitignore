@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local environments and caches
+.venv/
+.cache/
+.mplcache/
+.ipynb_checkpoints/
+
+# CoAuthor raw event logs are large and should be downloaded separately.
+coauthor-v1.0/
+
+# Survey response exports may contain sensitive/free-text data.
+CoAuthor - Metadata & Survey - Survey*.csv
+CoAuthor - Metadata & Survey - Survery*.csv
+
+# Local reference copy; cite/download externally instead of committing the PDF.
+2201.06796v2.pdf
+
+# Local copy of the CoAuthor interface is a separate nested repository.
+coauthor-interface/
